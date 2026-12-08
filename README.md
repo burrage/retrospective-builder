@@ -3,7 +3,7 @@ Overview
 
 The **Retrospective Builder** is an automation tool for Agile Product Managers or Development Leads for creating focused and useful Retrospective documents in Google Docs from Jira data.
 
-Retrospective Agent:
+Retrospective Builder:
 
 - Fetches Jira issues for an epic 
 - Builds a timeline for executives
